@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recipe and Hosting Plan</title>
+<style>
+    body {
+        font-family: serif;
+        background-color: #f5eedf;
+        color: #333;
+        padding: 20px;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    h2, h3 {
+        color: #333;
+        margin-top: 20px;
+        margin-bottom: 10px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 30px;
+        background-color: transparent;
+    }
+    th, td {
+        border: 2px solid #a39e93;
+        padding: 10px;
+    }
+    .recipe-table th {
+        text-align: center;
+        font-size: 1.2em;
+        font-weight: bold;
+    }
+    .recipe-table .images td {
+        text-align: center;
+        width: 50%;
+        padding: 20px;
+    }
+    .recipe-table .images img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+    .recipe-table .description {
+        text-align: center;
+        font-size: 0.9em;
+    }
+    .recipe-table .lists td {
+        vertical-align: top;
+        font-size: 0.9em;
+    }
+    .hosting-table th, .hosting-table td {
+        font-size: 0.9em;
+    }
+    .hosting-table .row-header {
+        font-weight: bold;
+        text-align: center;
+    }
+    .hosting-table .promo {
+        text-align: center;
+        font-weight: bold;
+        padding: 15px;
+    }
+    ul, ol {
+        margin: 0;
+        padding-left: 20px;
+    }
+    li {
+        margin-bottom: 5px;
+    }
+</style>
+</head>
+<body>
+
+    <!-- Recipe Section -->
+    <h3>Recipe</h3>
+    <table class="recipe-table">
+        <tr>
+            <th colspan="2" style="font-size: 1.5em; padding: 15px;">Scrambled Egg</th>
+        </tr>
+        <tr class="images">
+            <td>
+                <!-- Placeholder for the first image -->
+                <img src="#" alt="Scrambled eggs with toast" style="background-color: #ddd; min-height: 200px;">
+            </td>
+            <td>
+                <!-- Placeholder for the second image -->
+                <img src="#" alt="Scrambled eggs with fruit" style="background-color: #ddd; min-height: 200px;">
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="description">
+                Eggs are one of my favorite foods. Here is a recipe for deliciously rich scrambled eggs.
+            </td>
+        </tr>
+        <tr>
+            <th style="width: 50%;">Ingredients</th>
+            <th style="width: 50%;">Method</th>
+        </tr>
+        <tr class="lists">
+            <td>
+                <ul>
+                    <li>2 eggs</li>
+                    <li>1tbs butter</li>
+                    <li>2tbs cream</li>
+                </ul>
+            </td>
+            <td>
+                <ol>
+                    <li>Melt butter in a frying pan over a medium heat</li>
+                    <li>Gently mix the eggs and cream in a bowl</li>
+                    <li>Once butter has melted add cream and eggs</li>
+                    <li>Using a spatula fold the eggs from the edge of the pan to the center every 20 seconds (as if you are making an omelette)</li>
+                    <li>When the eggs are still moist remove from the heat (it will continue to cook on the plate until served)</li>
+                </ol>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Hosting Plan Section -->
+    <h3>Hosting Plan</h3>
+    <table class="hosting-table">
+        <tr>
+            <th style="width: 30%;"></th>
+            <th style="width: 35%; text-align: center;">Home starter hosting</th>
+            <th style="width: 35%; text-align: center;">Premium business hosting</th>
+        </tr>
+        <tr>
+            <td rowspan="2" class="row-header">Disk space | Bandwidth</td>
+            <td>250mb</td>
+            <td>1gb</td>
+        </tr>
+        <tr>
+            <td>5gb per month</td>
+            <td>50gb per month</td>
+        </tr>
+        <tr>
+            <td class="row-header">Email accounts</td>
+            <td>3</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td class="row-header">Server</td>
+            <td>Shared</td>
+            <td>VPS</td>
+        </tr>
+        <tr>
+            <td class="row-header">Support</td>
+            <td>Email</td>
+            <td>Telephone and email</td>
+        </tr>
+        <tr>
+            <td class="row-header">Setup</td>
+            <td>Free</td>
+            <td>Free</td>
+        </tr>
+        <tr>
+            <td class="row-header">FTP accounts</td>
+            <td>1</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td colspan="3" class="promo">Sign up now and save 10%!</td>
+        </tr>
+    </table>
+
+</body>
+</html>
